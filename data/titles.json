@@ -1097,8 +1097,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/about-us/how-we-help/prevention/stories/protecting-australians-at-work": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:38:10.000Z",
+"checked": "2026-12-11T09:38:10+00:00",
+"lastmod_seen": "2026-12-11T00:03:31.000Z",
 "status": 200,
 "tab_title": "Protecting Australians at Work",
 "title": "Protecting Australians at work",
@@ -2454,6 +2454,14 @@
 "status": 200,
 "tab_title": "‘Sun safe habits last a lifetime’: National Skin Cancer Action Week theme unveiled",
 "title": "‘Sun safe habits last a lifetime’: National Skin Cancer Action Week theme unveiled as Australia celebrates 45 years of Slip! Slop! Slap! and Sid Seagull",
+"v": 2
+},
+"https://www.cancer.org.au/about-us/news-and-media/media-releases/sun-safety-takes-centre-stage": {
+"checked": "2026-12-11T09:38:10+00:00",
+"lastmod_seen": "2026-12-10T22:54:45.000Z",
+"status": 200,
+"tab_title": "Sun safety takes centre stage as Cancer Council Australia and the Australian Government launch summer campaign",
+"title": "Sun safety takes centre stage as Cancer Council Australia and the Australian Government launch summer campaign",
 "v": 2
 },
 "https://www.cancer.org.au/about-us/news-and-media/media-releases/this-womens-health-week-cancer-council-australia-is-calling-on-australian-women-to-prioritise-cancer-screening-and-healthy-habits": {
@@ -8077,10 +8085,10 @@
 "v": 2
 },
 "https://www.cancer.org.au/save-your-skin": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:38:15.000Z",
+"checked": "2026-12-11T09:38:10+00:00",
+"lastmod_seen": "2026-12-11T05:05:02.000Z",
 "status": 200,
-"tab_title": "Are You SunSmart? Learn How To Save Your Skin",
+"tab_title": "Save Your Skin - Slip, Slop, Slap, Seek, Slide",
 "title": "Save Your Skin",
 "v": 2
 },
@@ -8197,8 +8205,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/save-your-skin/personal-stories/sam-short": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:38:30.000Z",
+"checked": "2026-12-11T09:38:10+00:00",
+"lastmod_seen": "2026-12-11T05:32:40.000Z",
 "status": 200,
 "tab_title": "Sam Short | Cancer story",
 "title": "Sam was competing in the World Championships, when he was told he had melanoma.",
@@ -9357,5 +9365,5 @@
 "v": 2
 }
 },
-"updated": "2026-12-10T08:44:46+00:00"
+"updated": "2026-12-11T09:38:17+00:00"
 }
