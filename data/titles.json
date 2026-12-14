@@ -689,8 +689,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/about-us": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:38:19.000Z",
+"checked": "2026-12-14T08:32:34+00:00",
+"lastmod_seen": "2026-12-14T04:44:11.000Z",
 "status": 200,
 "tab_title": "About us",
 "title": "About us",
@@ -1025,8 +1025,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/about-us/contact-us": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:38:13.000Z",
+"checked": "2026-12-14T08:32:34+00:00",
+"lastmod_seen": "2026-12-14T00:15:07.000Z",
 "status": 200,
 "tab_title": "Contact Us",
 "title": "Contact us",
@@ -2457,8 +2457,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/about-us/news-and-media/media-releases/sun-safety-takes-centre-stage": {
-"checked": "2026-12-11T09:38:10+00:00",
-"lastmod_seen": "2026-12-10T22:54:45.000Z",
+"checked": "2026-12-14T08:32:34+00:00",
+"lastmod_seen": "2026-12-14T05:09:49.000Z",
 "status": 200,
 "tab_title": "Sun safety takes centre stage as Cancer Council Australia and the Australian Government launch summer campaign",
 "title": "Sun safety takes centre stage as Cancer Council Australia and the Australian Government launch summer campaign",
@@ -8045,8 +8045,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/nt": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:39:35.000Z",
+"checked": "2026-12-14T08:32:34+00:00",
+"lastmod_seen": "2026-12-14T06:11:28.000Z",
 "status": 200,
 "tab_title": "Cancer Council Northern Territory",
 "title": "Cancer Council Northern Territory",
@@ -8205,8 +8205,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/save-your-skin/personal-stories/sam-short": {
-"checked": "2026-12-11T09:38:10+00:00",
-"lastmod_seen": "2026-12-11T05:32:40.000Z",
+"checked": "2026-12-14T08:32:34+00:00",
+"lastmod_seen": "2026-12-13T23:16:55.000Z",
 "status": 200,
 "tab_title": "Sam Short | Cancer story",
 "title": "Sam was competing in the World Championships, when he was told he had melanoma.",
@@ -9365,5 +9365,5 @@
 "v": 2
 }
 },
-"updated": "2026-12-13T07:55:07+00:00"
+"updated": "2026-12-14T08:32:43+00:00"
 }
