@@ -689,8 +689,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/about-us": {
-"checked": "2026-12-14T08:32:34+00:00",
-"lastmod_seen": "2026-12-14T04:44:11.000Z",
+"checked": "2026-12-15T14:36:31+00:00",
+"lastmod_seen": "2026-12-15T00:25:33.000Z",
 "status": 200,
 "tab_title": "About us",
 "title": "About us",
@@ -809,8 +809,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/about-us/about-cancer-council/nt/annual-report": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-10T05:24:14.000Z",
+"checked": "2026-12-15T14:36:31+00:00",
+"lastmod_seen": "2026-12-15T04:45:51.000Z",
 "status": 200,
 "tab_title": "Annual report | Cancer Council NT",
 "title": "Annual Report - Cancer Council Northern Territory",
@@ -1129,8 +1129,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/about-us/how-we-help/research/stories": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:38:10.000Z",
+"checked": "2026-12-15T14:36:31+00:00",
+"lastmod_seen": "2026-12-15T03:37:00.000Z",
 "status": 200,
 "tab_title": "Research stories",
 "title": "Cancer research stories",
@@ -1241,16 +1241,16 @@
 "v": 2
 },
 "https://www.cancer.org.au/about-us/how-we-help/research/stories/new-treatments-for-hard-to-treat-breast-cancers": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:38:10.000Z",
+"checked": "2026-12-15T14:36:31+00:00",
+"lastmod_seen": "2026-12-15T03:38:41.000Z",
 "status": 200,
 "tab_title": "Developing new treatments for hard to treat breast cancers",
 "title": "New treatments for hard to treat breast cancers",
 "v": 2
 },
 "https://www.cancer.org.au/about-us/how-we-help/research/stories/outsmarting-ovarian-cancer": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:38:10.000Z",
+"checked": "2026-12-15T14:36:31+00:00",
+"lastmod_seen": "2026-12-15T03:40:31.000Z",
 "status": 200,
 "tab_title": "Outsmarting ovarian cancer",
 "title": "Outsmarting ovarian cancer",
@@ -4147,11 +4147,19 @@
 "v": 2
 },
 "https://www.cancer.org.au/about-us/work-with-us/jobs/cca-dig-24-2026": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:38:14.000Z",
+"checked": "2026-12-15T14:36:31+00:00",
+"lastmod_seen": "2026-12-14T23:54:05.000Z",
 "status": 200,
 "tab_title": "Social Media Manager",
 "title": "Social Media Manager",
+"v": 2
+},
+"https://www.cancer.org.au/about-us/work-with-us/jobs/cca-php-12-2026": {
+"checked": "2026-12-15T14:36:31+00:00",
+"lastmod_seen": "2026-12-15T00:19:42.000Z",
+"status": 200,
+"tab_title": "Senior Policy Officer",
+"title": "Senior Policy Officer",
 "v": 2
 },
 "https://www.cancer.org.au/accessibility": {
@@ -8181,8 +8189,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/save-your-skin/personal-stories/megan-press": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:38:30.000Z",
+"checked": "2026-12-15T14:36:31+00:00",
+"lastmod_seen": "2026-12-15T00:59:37.000Z",
 "status": 200,
 "tab_title": "Megan Press | Cancer story",
 "title": "Megan Press, diagnosed with skin cancer at 21",
@@ -8205,8 +8213,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/save-your-skin/personal-stories/sam-short": {
-"checked": "2026-12-14T08:32:34+00:00",
-"lastmod_seen": "2026-12-13T23:16:55.000Z",
+"checked": "2026-12-15T14:36:31+00:00",
+"lastmod_seen": "2026-12-15T01:00:08.000Z",
 "status": 200,
 "tab_title": "Sam Short | Cancer story",
 "title": "Sam was competing in the World Championships, when he was told he had melanoma.",
@@ -8261,8 +8269,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/save-your-skin/what-is-healthy-skin": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:38:17.000Z",
+"checked": "2026-12-15T14:36:31+00:00",
+"lastmod_seen": "2026-12-15T01:06:47.000Z",
 "status": 200,
 "tab_title": "Why suntanned skin isn’t healthy skin",
 "title": "Why suntanned skin isn’t healthy skin",
@@ -9365,5 +9373,5 @@
 "v": 2
 }
 },
-"updated": "2026-12-14T08:32:43+00:00"
+"updated": "2026-12-15T14:36:49+00:00"
 }
