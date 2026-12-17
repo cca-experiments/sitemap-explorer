@@ -4162,6 +4162,14 @@
 "title": "Senior Policy Officer",
 "v": 2
 },
+"https://www.cancer.org.au/about-us/work-with-us/jobs/cca-pol-19-2025": {
+"checked": "2026-12-17T00:49:24+00:00",
+"lastmod_seen": "2026-12-16T22:50:34.000Z",
+"status": 200,
+"tab_title": "Policy Officer {Jobs}",
+"title": "Policy Officer",
+"v": 2
+},
 "https://www.cancer.org.au/accessibility": {
 "checked": "2026-12-10T08:09:16+00:00",
 "lastmod_seen": "2026-12-09T23:39:35.000Z",
@@ -9373,5 +9381,5 @@
 "v": 2
 }
 },
-"updated": "2026-12-16T08:54:17+00:00"
+"updated": "2026-12-17T00:49:26+00:00"
 }

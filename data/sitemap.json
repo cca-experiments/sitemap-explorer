@@ -1,7 +1,7 @@
 {
 "source": "https://www.cancer.org.au/sitemap.xml",
-"fetched": "2026-12-16T08:54:16+00:00",
-"count": 1086,
+"fetched": "2026-12-17T00:49:23+00:00",
+"count": 1087,
 "pages": [
 {"url": "https://www.cancer.org.au/", "lastmod": "2026-12-09T23:37:15.000Z"},
 {"url": "https://www.cancer.org.au/about-us", "lastmod": "2026-12-15T00:25:33.000Z"},
@@ -438,6 +438,7 @@
 {"url": "https://www.cancer.org.au/about-us/work-with-us/jobs", "lastmod": "2026-12-09T23:38:13.000Z"},
 {"url": "https://www.cancer.org.au/about-us/work-with-us/jobs/cca-dig-24-2026", "lastmod": "2026-12-14T23:54:05.000Z"},
 {"url": "https://www.cancer.org.au/about-us/work-with-us/jobs/cca-php-12-2026", "lastmod": "2026-12-15T00:19:42.000Z"},
+{"url": "https://www.cancer.org.au/about-us/work-with-us/jobs/cca-pol-19-2025", "lastmod": "2026-12-16T22:50:34.000Z"},
 {"url": "https://www.cancer.org.au/accessibility", "lastmod": "2026-12-09T23:39:35.000Z"},
 {"url": "https://www.cancer.org.au/bowelscreening", "lastmod": "2026-12-09T23:38:17.000Z"},
 {"url": "https://www.cancer.org.au/bowelscreening/45-49", "lastmod": "2026-12-09T23:38:25.000Z"},
