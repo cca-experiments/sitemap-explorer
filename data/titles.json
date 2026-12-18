@@ -857,8 +857,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/about-us/about-cancer-council/nt/team": {
-"checked": "2026-12-17T22:42:16+00:00",
-"lastmod_seen": "2026-12-17T22:36:07.000Z",
+"checked": "2026-12-18T22:40:35+00:00",
+"lastmod_seen": "2026-12-17T22:36:32.000Z",
 "status": 200,
 "tab_title": "Our team | Cancer Council NT",
 "title": "Our Team - Cancer Council Northern Territory",
@@ -2521,8 +2521,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/about-us/partnerships": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:38:13.000Z",
+"checked": "2026-12-18T22:40:35+00:00",
+"lastmod_seen": "2026-12-18T00:03:01.000Z",
 "status": 200,
 "tab_title": "Partnerships",
 "title": "Partnerships",
@@ -2537,8 +2537,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/about-us/partnerships/corporate-partnerships": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:38:13.000Z",
+"checked": "2026-12-18T22:40:35+00:00",
+"lastmod_seen": "2026-12-18T00:05:35.000Z",
 "status": 200,
 "tab_title": "Corporate Partnerships",
 "title": "Corporate partnerships",
@@ -4483,8 +4483,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/bowelscreening/reorder-kit": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:39:31.000Z",
+"checked": "2026-12-18T22:40:35+00:00",
+"lastmod_seen": "2026-12-18T05:26:18.000Z",
 "status": 200,
 "tab_title": "Free home bowel screening test kit | Re-order",
 "title": "Order a free bowel cancer screening test kit",
@@ -4523,8 +4523,8 @@
 "v": 2
 },
 "https://www.cancer.org.au/cancer-information/causes-and-prevention": {
-"checked": "2026-12-10T08:09:16+00:00",
-"lastmod_seen": "2026-12-09T23:38:10.000Z",
+"checked": "2026-12-18T22:40:35+00:00",
+"lastmod_seen": "2026-12-18T00:07:29.000Z",
 "status": 200,
 "tab_title": "Cancer Causes and Prevention",
 "title": "Causes and prevention",
@@ -9381,5 +9381,5 @@
 "v": 2
 }
 },
-"updated": "2026-12-17T22:42:33+00:00"
+"updated": "2026-12-18T22:40:44+00:00"
 }
